@@ -1,0 +1,10 @@
+☀️ Weather App
+A modern, responsive Weather App built with HTML, CSS, JavaScript & OpenWeatherMap API. Get real-time weather for any city worldwide!
+
+✨ Features
+✅ Real-time Weather (Temperature, Description, Icon)
+✅ Search Any City (Global coverage)
+✅ Beautiful Animations & Glassmorphism UI
+✅ Responsive Design (Mobile + Desktop)
+✅ Error Handling (Invalid cities)
+✅ Enter Key Support
